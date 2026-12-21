@@ -6,8 +6,8 @@
 # users install with `brew install --cask gautham-v/tap/daybar`.
 # The values here are the last release's and need no hand edits.
 cask "daybar" do
-  version "0.3.0"
-  sha256 "a434eadc27091a7b202959854954ffca1e1d1efbc48808658116956ad7ef6b0e"
+  version "0.3.1"
+  sha256 "a6f5798430d30d88366ab713de59f43cd1336129ce397f3ddc685023fcceff9b"
 
   url "https://github.com/gautham-v/daybar/releases/download/v#{version}/Daybar-#{version}.zip"
   name "Daybar"
